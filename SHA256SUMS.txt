@@ -1,4 +1,4 @@
-959bc07de5a38940fd56e47b154d08abda21d36dcb1bd79b170baf1b54fef435  orbit-1.1.0/OrbitOptimizer-1.1.0-win-x64.zip
+a4302a06ecb661484ae53d67d48b66f450cca2d5df08749aebadaa9bd6d234e7  orbit-1.2.0/OrbitOptimizer-1.2.0-win-x64.zip
 b16f29461842776cfdada02d9485f4a5dfb8333d955eb7b240fa853a586e2a2a  2.2.0/NextTweaks-Setup-fr-FR.msi
 93fee8f1aa64e8945ef851339f5fa4dec31aa88db5da6487463a7e56238a746a  2.2.0/NextTweaks-Setup-en-US.msi
 27e2a54bbb474e3b1357d209d3b84572bdd5de7c1c98f1ef4c95e93aa8a91218  2.2.0/NextTweaks.exe
